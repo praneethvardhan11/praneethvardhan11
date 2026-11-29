@@ -2,7 +2,7 @@
 
 **AI/ML Engineer** with 3+ years building production ML and GenAI systems: RAG, LLM serving, and MLOps.
 
-- 🔭 Currently: scaling GenAI applications at **Nexora Technologies**
+- 🔭 Currently: scaling GenAI applications at **American Express**
 - 🛠️ Building in public: **[rag-benchmark](https://github.com/praneethvardhan11/rag-benchmark)**, a tool that finds the best RAG retrieval setup for your documents, with data
 - 🎯 Open to: applied AI/ML engineering roles in LLM infrastructure, RAG systems, and model serving
 - 📫 [LinkedIn](https://www.linkedin.com/in/praneethvardhankakulavarapu/)
